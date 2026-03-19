@@ -1,2 +1,4 @@
 # user-specific-todos-backend
-Backend Repository for User specific Todos.
+Description: Backend Repository for User specific Todos.
+
+Initial Express Setup is made at version: 1.0.0
