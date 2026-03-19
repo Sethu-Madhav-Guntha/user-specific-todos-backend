@@ -1,11 +1,16 @@
 import express from "express";
+import dotenv from "dotenv";
+
+import connectDB from "./src/config/db.js";
+import userRouter from "./src/routes/user.route.js";
 
 const app = express();
+dotenv.config();
+const PORT = process.env.PORT;
+connectDB();
+app.use(express.json());
+app.use("/users", userRouter);
 
-app.listen(3500, ()=>{
-    console.log("App is Listening at Port: 3500");
-});
-
-app.get("/", (req, res)=>{
-    res.send("At Home Route");
+app.listen(PORT, () => {
+    console.log(`App is Listening at Port: ${PORT}`);
 });
