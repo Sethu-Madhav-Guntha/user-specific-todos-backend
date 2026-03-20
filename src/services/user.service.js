@@ -4,7 +4,7 @@ import jwt from "jsonwebtoken";
 import userModel from "../models/user.model.js";
 
 const generateToken = (information) => {
-    const token = jwt.sign({information}, process.env.JWT_SECRET_KEY, { expiresIn: "1h" });
+    const token = jwt.sign({ userId: information }, process.env.JWT_SECRET_KEY, { expiresIn: "1h" });
     return token;
 }
 

@@ -1,6 +1,6 @@
 {
   "name": "user-specific-todos-backend",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Backend for User specific Todos.",
   "homepage": "https://github.com/Sethu-Madhav-Guntha/user-specific-todos-backend#readme",
   "bugs": {
@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
